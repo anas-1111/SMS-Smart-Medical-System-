@@ -7,7 +7,7 @@ from urllib.parse import quote_plus
 import google.generativeai as genai
 
 # ⚙️ configure Gemini once here
-genai.configure(api_key="AIzaSyCVlbh7euN0VtZIepD-NtI3PTcZtoQ95P4")
+genai.configure(api_key="###")
 model = genai.GenerativeModel("models/gemini-2.5-flash")
 
 # include your scraper, helpers, etc.
