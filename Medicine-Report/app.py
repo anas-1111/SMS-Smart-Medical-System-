@@ -6,7 +6,7 @@ import google.generativeai as genai
 
 # -------------------- GEMINI SETUP --------------------
 # 🔹 Replace YOUR_API_KEY with your actual Gemini API key
-genai.configure(api_key="AIzaSyCVlbh7euN0VtZIepD-NtI3PTcZtoQ95P4")
+genai.configure(api_key="###")
 
 model = genai.GenerativeModel("models/gemini-2.5-flash")
 
